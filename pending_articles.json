@@ -26305,7 +26305,17 @@
       "parser": "default",
       "discovered": "2026-11-29T00:27:35+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/one-source-claims-sony-will-announce-some-kind-of-new-software-related-news-on-december-2/",
+      "title": "One source claims Sony will announce some kind of new “software” related news on December 2",
+      "author": "AndreaMobile",
+      "published": "2026-11-29T08:47:19+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-11-29T12:13:11+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-11-29T00:27:35+00:00"
+  "last_checked": "2026-11-29T12:13:11+00:00"
 }
