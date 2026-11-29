@@ -26295,7 +26295,17 @@
       "parser": "default",
       "discovered": "2026-11-28T16:09:02+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/",
+      "title": "Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens",
+      "author": "Joe Rossignol",
+      "published": "2026-11-28T23:50:03+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-11-29T00:27:35+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-11-28T16:09:02+00:00"
+  "last_checked": "2026-11-29T00:27:35+00:00"
 }
