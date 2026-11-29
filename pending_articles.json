@@ -26345,7 +26345,27 @@
       "parser": "default",
       "discovered": "2026-11-29T16:09:22+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/europeans-watch-this-sony-a7rv-for-2-591-only-at-amazon-germany/",
+      "title": "EUROPEANS watch this: Sony A7rV for 2.591 only at Amazon Germany!",
+      "author": "AndreaMobile",
+      "published": "2026-11-29T17:28:15+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-11-29T20:09:13+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/",
+      "title": "iPod Nano Can Finally Run iOS",
+      "author": "Hartley Charlton",
+      "published": "2026-11-29T18:10:38+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-11-29T20:09:13+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-11-29T16:09:22+00:00"
+  "last_checked": "2026-11-29T20:09:13+00:00"
 }
