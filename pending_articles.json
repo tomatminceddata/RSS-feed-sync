@@ -26315,7 +26315,37 @@
       "parser": "default",
       "discovered": "2026-11-29T12:13:11+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/29/best-cyber-week-apple-deals/",
+      "title": "Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More",
+      "author": "Mitchel Broussard",
+      "published": "2026-11-29T15:50:32+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-11-29T16:09:22+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/29/apple-gift-card-amazon-deal/",
+      "title": "Apple Gift Card Purchases Over $100 on Amazon Include $15 Credit",
+      "author": "Mitchel Broussard",
+      "published": "2026-11-29T15:39:35+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-11-29T16:09:22+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/29/airpods-max-2-cyber-monday/",
+      "title": "AirPods Max 2 Drop to Record Low $399 Price for Cyber Monday",
+      "author": "Mitchel Broussard",
+      "published": "2026-11-29T14:38:20+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-11-29T16:09:22+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-11-29T12:13:11+00:00"
+  "last_checked": "2026-11-29T16:09:22+00:00"
 }
