@@ -26495,7 +26495,77 @@
       "parser": "default",
       "discovered": "2026-11-30T16:10:56+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-Demand-Billing-for-OneLake-Pay-Only-for-What-You-Use/ba-p/5428932",
+      "title": "On-Demand Billing for OneLake: Pay Only for What You Use",
+      "author": "ElizabethO",
+      "published": "2026-11-30T18:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-11-30T20:09:42+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Publish-and-consume-Business-Events-with-Eventstream-Generally/ba-p/5410767",
+      "title": "Publish and consume Business Events with Eventstream (Generally Available)",
+      "author": "robece-msft",
+      "published": "2026-11-30T17:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-11-30T20:09:42+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/30/whatsapp-drops-support-older-iphones/",
+      "title": "WhatsApp Drops Support for Older iPhones, Warns About Security Vulnerabilities",
+      "author": "Juli Clover",
+      "published": "2026-11-30T18:31:33+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-11-30T20:09:42+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/30/best-cyber-monday-accessory-deals/",
+      "title": "Best Cyber Monday Accessory Discounts From Amazon, Anker, Sonos, and More",
+      "author": "Mitchel Broussard",
+      "published": "2026-11-30T16:52:22+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-11-30T20:09:42+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/30/apple-podcasts-replay/",
+      "title": "Apple Podcasts Now Has Its Own Year-End Replay",
+      "author": "Hartley Charlton",
+      "published": "2026-11-30T16:32:23+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-11-30T20:09:42+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/30/apple-music-most-popular-song-in-2026/",
+      "title": "Apple Music's Most Popular Song in 2026 Revealed",
+      "author": "Joe Rossignol",
+      "published": "2026-11-30T16:19:03+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-11-30T20:09:42+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/30/best-cyber-week-apple-deals/",
+      "title": "Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More",
+      "author": "Mitchel Broussard",
+      "published": "2026-11-30T13:28:00+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-11-30T20:09:42+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-11-30T16:10:56+00:00"
+  "last_checked": "2026-11-30T20:09:42+00:00"
 }
