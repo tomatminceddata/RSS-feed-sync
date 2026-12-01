@@ -26675,7 +26675,37 @@
       "parser": "default",
       "discovered": "2026-12-01T08:17:40+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/look-at-this-sony-a6700-with-fuji-film-styles/",
+      "title": "Look at this Sony A6700 with Fuji film styles ;)",
+      "author": "AndreaMobile",
+      "published": "2026-12-01T11:01:09+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T12:18:51+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/01/iphone-18-and-iphone-18e-to-share-9gb-ram/",
+      "title": "iPhone 18 and iPhone 18e Rumored to Share A20 Chip and 9GB RAM",
+      "author": "Hartley Charlton",
+      "published": "2026-12-01T12:09:11+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T12:18:51+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/01/iphone-18e-could-feature-dynamic-island/",
+      "title": "iPhone 18e Could Feature Dynamic Island",
+      "author": "Hartley Charlton",
+      "published": "2026-12-01T11:47:57+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T12:18:51+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-01T08:17:40+00:00"
+  "last_checked": "2026-12-01T12:18:51+00:00"
 }
