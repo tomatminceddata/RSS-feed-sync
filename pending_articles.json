@@ -26705,7 +26705,77 @@
       "parser": "default",
       "discovered": "2026-12-01T12:18:51+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/some-totally-unconfirmed-rumor-about-a-major-sony-a7siii-firmware-update-coming-tomorrow/",
+      "title": "Wild Rumor: Major Sony A7S III Firmware Update Dropping Tomorrow?",
+      "author": "AndreaMobile",
+      "published": "2026-12-01T14:56:04+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T16:14:04+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/01/ios-27-3-subscriptions-for-groups/",
+      "title": "iOS 27.3 Will Let You Buy App Subscriptions for Groups",
+      "author": "Hartley Charlton",
+      "published": "2026-12-01T15:22:51+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T16:14:04+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/01/djay-pro-6-launch/",
+      "title": "Djay Pro 6 Debuts With TrackSense Music Intelligence Features",
+      "author": "Eric Slivka",
+      "published": "2026-12-01T15:00:11+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T16:14:04+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/01/black-friday-cyber-monday-deals-gone/",
+      "title": "Get These Black Friday/Cyber Monday Apple Deals Before They're Gone",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-01T14:42:18+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T16:14:04+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/01/north-carolina-delays-mobile-id-rollout/",
+      "title": "North Carolina Delays Mobile ID Rollout Until Spring 2027",
+      "author": "Hartley Charlton",
+      "published": "2026-12-01T14:15:05+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T16:14:04+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/01/iphone-18-downgrades/",
+      "title": "iPhone 18 Downgrades Could Blur the Line With Cheaper iPhone 18e",
+      "author": "Hartley Charlton",
+      "published": "2026-12-01T14:03:24+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T16:14:04+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/01/apple-battersea-christmas-project-returns/",
+      "title": "Apple's Battersea Christmas Display Project Returns",
+      "author": "Hartley Charlton",
+      "published": "2026-12-01T12:20:34+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T16:14:04+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-01T12:18:51+00:00"
+  "last_checked": "2026-12-01T16:14:04+00:00"
 }
