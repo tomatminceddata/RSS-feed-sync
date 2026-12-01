@@ -26565,7 +26565,77 @@
       "parser": "default",
       "discovered": "2026-11-30T20:09:42+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/",
+      "title": "Anthropic Delays Next Claude Model, Wants Rivals to Follow",
+      "author": "Juli Clover",
+      "published": "2026-11-30T23:53:14+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T00:36:33+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/30/app-store-spyware-issue/",
+      "title": "Spyware Disguised as Network Test App Hid in App Store for Months",
+      "author": "Juli Clover",
+      "published": "2026-11-30T23:24:56+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T00:36:33+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/30/homepod-mini-2-siri-ai/",
+      "title": "HomePod Mini 2 Supports Siri AI With Latest Betas",
+      "author": "Juli Clover",
+      "published": "2026-11-30T22:24:54+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T00:36:33+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/30/apple-releases-macos-27-3-beta-3/",
+      "title": "macOS Golden Gate 27.3 Beta 3 Now Available for Developers",
+      "author": "Juli Clover",
+      "published": "2026-11-30T21:51:12+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T00:36:33+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3/",
+      "title": "Apple Releases Third Betas of iOS 27.3 and iPadOS 27.3",
+      "author": "Juli Clover",
+      "published": "2026-11-30T21:36:48+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T00:36:33+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3/",
+      "title": "Apple Releases Third watchOS 27.3, tvOS 27.3 and visionOS 27.3 Betas",
+      "author": "Juli Clover",
+      "published": "2026-11-30T21:35:00+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T00:36:33+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
+      "title": "OpenAI Accuses Apple of Stealing Hardware Secrets and Pressuring Suppliers",
+      "author": "Juli Clover",
+      "published": "2026-11-30T20:31:46+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T00:36:33+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-11-30T20:09:42+00:00"
+  "last_checked": "2026-12-01T00:36:33+00:00"
 }
