@@ -26655,7 +26655,27 @@
       "parser": "default",
       "discovered": "2026-12-01T04:15:15+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/camera-hacks-news-sony-fx30-records-5-7k-open-gate-and-sony-fx2-reaches-6-5k-at-25p/",
+      "title": "Camera hacks news: Sony FX30 records 5.7K open gate and Sony FX2 reaches 6.5K at 25p",
+      "author": "AndreaMobile",
+      "published": "2026-12-01T05:37:06+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T08:17:40+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/amazon-deals-2026-12-01/",
+      "title": "Amazon Europe Sony E-mount deals (Dec 1): Sirui Aurora 35mm F1.4 15% off, Sony FE 135mm F1.8 GM and E 11mm F1.8 reduced",
+      "author": "AndreaMobile",
+      "published": "2026-12-01T04:24:29+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-01T08:17:40+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-01T04:15:15+00:00"
+  "last_checked": "2026-12-01T08:17:40+00:00"
 }
