@@ -26885,7 +26885,17 @@
       "parser": "default",
       "discovered": "2026-12-02T00:31:51+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/01/cook-ternus-warren-buffett-tribute/",
+      "title": "Tim Cook and John Ternus Pay Tribute to Warren Buffett",
+      "author": "Juli Clover",
+      "published": "2026-12-02T00:56:26+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T04:14:46+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-02T00:31:51+00:00"
+  "last_checked": "2026-12-02T04:14:46+00:00"
 }
