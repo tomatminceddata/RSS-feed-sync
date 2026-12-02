@@ -26955,7 +26955,77 @@
       "parser": "default",
       "discovered": "2026-12-02T12:18:27+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/new-sony-camera-verify-update-coming-today/",
+      "title": "Sony “Camera Verify” has been announced",
+      "author": "AndreaMobile",
+      "published": "2026-12-02T12:59:12+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T16:14:07+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/apple-job-listings-sell-products-via-ai-agents/",
+      "title": "Apple Preparing Online Store for AI Agent Integration",
+      "author": "Tim Hardwick",
+      "published": "2026-12-02T16:06:18+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T16:14:07+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/spotify-wrapped-2026-now-available/",
+      "title": "Spotify Wrapped 2026 Now Available",
+      "author": "Hartley Charlton",
+      "published": "2026-12-02T15:40:01+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T16:14:07+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/apple-video-features-parents-disabilities/",
+      "title": "Apple Shares New Video Highlighting Features for Parents With Disabilities",
+      "author": "Tim Hardwick",
+      "published": "2026-12-02T15:10:34+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T16:14:07+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/proled-macbook-pro-1000-discount/",
+      "title": "PROLED MacBook Pro Receives Massive $1,000 Amazon Discount [Update: Gone]",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-02T14:14:11+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T16:14:07+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/apple-502-million-payout-optis-patent-dispute/",
+      "title": "Apple Escapes $502 Million Payout in UK Optis Patent Dispute",
+      "author": "Tim Hardwick",
+      "published": "2026-12-02T13:36:50+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T16:14:07+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/iphone-20-pro-redesign-less-radical-than-expected/",
+      "title": "iPhone 20 Pro's Redesign May Be Less Radical Than Expected",
+      "author": "Hartley Charlton",
+      "published": "2026-12-02T13:05:40+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T16:14:07+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-02T12:18:27+00:00"
+  "last_checked": "2026-12-02T16:14:07+00:00"
 }
