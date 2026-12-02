@@ -26925,7 +26925,37 @@
       "parser": "default",
       "discovered": "2026-12-02T08:16:22+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/competition-news-new-fujifilm-x-t6-with-sony-made-40mp-white-pixel-sensor/",
+      "title": "Competition news: New Fujifilm X-T6 with Sony made 40MP white pixel sensor!",
+      "author": "AndreaMobile",
+      "published": "2026-12-02T10:09:33+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T12:18:27+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/facebook-messenger-now-works-with-apple-carplay/",
+      "title": "Facebook Messenger Now Works With Apple CarPlay",
+      "author": "Tim Hardwick",
+      "published": "2026-12-02T11:51:26+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T12:18:27+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/apple-oled-ipad-air-supply-race-heats-up/",
+      "title": "Apple's OLED iPad Air Supply Race Heats Up as BOE Starts Production",
+      "author": "Tim Hardwick",
+      "published": "2026-12-02T11:17:43+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T12:18:27+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-02T08:16:22+00:00"
+  "last_checked": "2026-12-02T12:18:27+00:00"
 }
