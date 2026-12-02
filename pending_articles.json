@@ -26895,7 +26895,37 @@
       "parser": "default",
       "discovered": "2026-12-02T04:14:46+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/sony-tidbits-1926/",
+      "title": "Sony Tidbits…",
+      "author": "AndreaMobile",
+      "published": "2026-12-02T07:54:40+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T08:16:22+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/viltrox-teases-the-launch-of-a-new-pro-lens-18mm-f-1-2-pro-or-40mm-f-1-2-pro-coming/",
+      "title": "Viltrox teases the launch of a new PRO lens: 18mm f/1.2 Pro or 40mm f/1.2 Pro coming?",
+      "author": "AndreaMobile",
+      "published": "2026-12-02T06:37:07+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T08:16:22+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/amazon-deals-2026-12-02/",
+      "title": "Sony deals in Europe (Dec 2): Sony Alpha 1 for €5,099 at Calumet (−22%), ZV-E1 kit €2,299, A1 II £5,499 at Park Cameras",
+      "author": "AndreaMobile",
+      "published": "2026-12-02T06:34:34+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T08:16:22+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-02T04:14:46+00:00"
+  "last_checked": "2026-12-02T08:16:22+00:00"
 }
