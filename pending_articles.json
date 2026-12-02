@@ -27025,7 +27025,57 @@
       "parser": "default",
       "discovered": "2026-12-02T16:14:07+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/airpods-max-2-vs-beats-360/",
+      "title": "AirPods Max 2 or Beats 360? Here's Which Apple Headphones to Get",
+      "author": "Juli Clover",
+      "published": "2026-12-02T20:12:36+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T20:12:57+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/homeview-software-27-2-2/",
+      "title": "Apple Releases 27.2.2 HomeView Software Update",
+      "author": "Juli Clover",
+      "published": "2026-12-02T18:44:47+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T20:12:57+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/filemaker-pro-ai-coding-agents/",
+      "title": "Apple's FileMaker Pro Gaining Support for AI Coding Agents",
+      "author": "Joe Rossignol",
+      "published": "2026-12-02T17:00:05+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T20:12:57+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/chatgpt-redesigned-iphone-duo-expands-dots/",
+      "title": "ChatGPT Brings Redesigned App to iPhone Duo, Expands 'Dots' Access",
+      "author": "Hartley Charlton",
+      "published": "2026-12-02T16:48:39+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T20:12:57+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/missed-black-friday-macbook-air/",
+      "title": "Missed Black Friday? Amazon's MacBook Air Sale Brings Back Big $399 Discount",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-02T16:33:02+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-02T20:12:57+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-02T16:14:07+00:00"
+  "last_checked": "2026-12-02T20:12:57+00:00"
 }
