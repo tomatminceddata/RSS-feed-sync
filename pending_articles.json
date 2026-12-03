@@ -27155,7 +27155,27 @@
       "parser": "default",
       "discovered": "2026-12-03T08:16:43+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/and-now-also-the-sony-a7cii-got-open-gate/",
+      "title": "And now also the Sony A7cII got Open Gate :)",
+      "author": "AndreaMobile",
+      "published": "2026-12-03T10:46:08+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T12:18:47+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/",
+      "title": "Apple Backs US Warning Over AI Threat to Encryption",
+      "author": "Tim Hardwick",
+      "published": "2026-12-03T10:30:21+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T12:18:47+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-03T08:16:43+00:00"
+  "last_checked": "2026-12-03T12:18:47+00:00"
 }
