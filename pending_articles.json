@@ -27255,7 +27255,77 @@
       "parser": "default",
       "discovered": "2026-12-03T16:13:44+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Upgrade-existing-SQL-analytics-endpoints-with-the-new-metadata/ba-p/5446936",
+      "title": "Upgrade existing SQL analytics endpoints with the new metadata sync upgrade APIs (Preview)",
+      "author": "prl",
+      "published": "2026-12-03T18:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-03T20:11:43+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
+      "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
+      "author": "prl",
+      "published": "2026-12-03T17:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-03T20:11:43+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/new-swift-lock-go-from-holstered-to-shooting-in-less-than-a-second/",
+      "title": "New SWIFT-LOCK GO: from holstered to shooting in less than a second",
+      "author": "AndreaMobile",
+      "published": "2026-12-03T18:09:54+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T20:11:43+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/03/m5-mac-studio-display-xdr-issue/",
+      "title": "Some M5 Macs Have a Studio Display XDR Problem",
+      "author": "Juli Clover",
+      "published": "2026-12-03T19:30:38+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T20:11:43+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/03/cyber-week-iphone-deals/",
+      "title": "Cyber Week iPhone Deals: Get an iPhone Duo at No Cost for the Holidays",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-03T19:14:33+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T20:11:43+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/03/alan-dye-on-why-he-left-apple-for-meta/",
+      "title": "Apple's Former Software Design Chief Alan Dye on Why He Joined Meta",
+      "author": "Joe Rossignol",
+      "published": "2026-12-03T17:06:59+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T20:11:43+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/",
+      "title": "Meta Considers iPhone Rival and Revives Smartwatch Plans",
+      "author": "Hartley Charlton",
+      "published": "2026-12-03T16:39:04+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T20:11:43+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-03T16:13:44+00:00"
+  "last_checked": "2026-12-03T20:11:43+00:00"
 }
