@@ -27075,7 +27075,57 @@
       "parser": "default",
       "discovered": "2026-12-02T20:12:57+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/todays-cybermonday-deals-at-bhphotos-dealzone-and-amazon/",
+      "title": "Today’s Cybermonday deals at BHphoto’s Dealzone and Amazon.",
+      "author": "AndreaMobile",
+      "published": "2026-12-02T20:54:02+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T00:33:49+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february/",
+      "title": "Apple's HomeView is Backordered Into February",
+      "author": "Juli Clover",
+      "published": "2026-12-02T23:57:13+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T00:33:49+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/carrot-weather-almanac/",
+      "title": "CARROT Weather Adds Almanac for Personal Weather History",
+      "author": "Juli Clover",
+      "published": "2026-12-02T23:01:59+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T00:33:49+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/",
+      "title": "Instagram Cracking Down on Unlabeled Realistic AI Content",
+      "author": "Juli Clover",
+      "published": "2026-12-02T22:12:02+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T00:33:49+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/02/iphone-duo-repair-parts-shortage/",
+      "title": "Apple Stores Running Short on iPhone Duo Repair Parts",
+      "author": "Juli Clover",
+      "published": "2026-12-02T20:59:51+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T00:33:49+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-02T20:12:57+00:00"
+  "last_checked": "2026-12-03T00:33:49+00:00"
 }
