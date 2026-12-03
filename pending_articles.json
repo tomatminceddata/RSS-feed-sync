@@ -27125,7 +27125,37 @@
       "parser": "default",
       "discovered": "2026-12-03T00:33:49+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/compeition-new-nikon-announced-the-new-41mp-nikon-z70-aps-c-camera/",
+      "title": "Competition new: Nikon announced the new 41Mp Nikon Z70 APS-C camera",
+      "author": "AndreaMobile",
+      "published": "2026-12-03T05:45:28+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T08:16:43+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/amazon-deals-2026-12-03/",
+      "title": "Sony deals in Europe (Dec 3): Sony A7 IV body €1,999 (−29%) at Fotokoch, Alpha 1 €5,099 at Calumet, A1 II £5,499 at Park Cameras",
+      "author": "AndreaMobile",
+      "published": "2026-12-03T05:09:15+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T08:16:43+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/new-sg-image-7-5mm-f-2-8-fisheye-aps-c-e-lens-in-stock-at-bhphoto/",
+      "title": "New SG-image 7.5mm f/2.8 Fisheye APS-C E Lens in Stock at BHphoto",
+      "author": "AndreaMobile",
+      "published": "2026-12-03T04:23:38+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-03T08:16:43+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-03T00:33:49+00:00"
+  "last_checked": "2026-12-03T08:16:43+00:00"
 }
