@@ -27425,7 +27425,67 @@
       "parser": "default",
       "discovered": "2026-12-04T12:13:50+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/why-5-7k-open-gate-on-the-sony-a7iv-is-a-big-deal/",
+      "title": "Why 5.7K Open Gate on the Sony A7IV is a big deal",
+      "author": "AndreaMobile",
+      "published": "2026-12-04T14:03:09+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-04T16:10:59+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/04/red-airpods-max-2-100-off/",
+      "title": "Apple's New (RED) AirPods Max 2 Now Available for $100 Off",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-04T15:36:08+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-04T16:10:59+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/04/airpods-5-drop-to-99/",
+      "title": "AirPods 5 Drop to $99 for the First Time Ever on Amazon",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-04T15:26:24+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-04T16:10:59+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/04/apple-loses-early-appeal-in-apple-pay-fees-lawsuit/",
+      "title": "Apple Loses Early Appeal Bid in Apple Pay Fees Lawsuit",
+      "author": "Hartley Charlton",
+      "published": "2026-12-04T15:09:24+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-04T16:10:59+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/04/whatsapp-strengthens-spam-protection-usernames/",
+      "title": "WhatsApp Strengthens Built-In Spam Protections for Usernames",
+      "author": "Tim Hardwick",
+      "published": "2026-12-04T13:08:55+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-04T16:10:59+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/04/jon-prosser-year-long-delay-ios-26-leaks-case/",
+      "title": "Jon Prosser Pushes for Year-Long Delay in iOS 26 Leaks Case",
+      "author": "Tim Hardwick",
+      "published": "2026-12-04T12:26:06+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-04T16:10:59+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-04T12:13:50+00:00"
+  "last_checked": "2026-12-04T16:10:59+00:00"
 }
