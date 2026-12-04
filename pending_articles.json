@@ -27395,7 +27395,37 @@
       "parser": "default",
       "discovered": "2026-12-04T08:12:46+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/04/bbc-iplayer-uhd-streaming-apple-tv-4k/",
+      "title": "BBC iPlayer App Gains UHD Streaming Support on Apple TV 4K",
+      "author": "Tim Hardwick",
+      "published": "2026-12-04T11:03:53+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-04T12:13:50+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/04/iphone-18-delays-memory-costs-ternus-decisions/",
+      "title": "iPhone 18 Delays Linked to Memory Costs and Ternus Decisions",
+      "author": "Tim Hardwick",
+      "published": "2026-12-04T10:09:49+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-04T12:13:50+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/04/whatsapp-group-chats-balsio-europe/",
+      "title": "WhatsApp Group Chats Now Work With Third-Party App in Europe",
+      "author": "Tim Hardwick",
+      "published": "2026-12-04T10:00:00+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-04T12:13:50+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-04T08:12:46+00:00"
+  "last_checked": "2026-12-04T12:13:50+00:00"
 }
