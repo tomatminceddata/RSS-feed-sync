@@ -27555,7 +27555,27 @@
       "parser": "default",
       "discovered": "2026-12-05T00:24:45+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/new-sony-vibecoded-filmstyles-on-the-sony-a6000-and-a6400/",
+      "title": "New Sony vibecoded filmstyles on the Sony A6000 and A6400",
+      "author": "AndreaMobile",
+      "published": "2026-12-05T14:15:48+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-05T16:08:56+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/05/top-stories-five-new-red-apple-products/",
+      "title": "Top Stories: Five New (RED) Apple Products, iPhone Rumors, and More",
+      "author": "MacRumors Staff",
+      "published": "2026-12-05T14:00:12+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-05T16:08:56+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-05T00:24:45+00:00"
+  "last_checked": "2026-12-05T16:08:56+00:00"
 }
