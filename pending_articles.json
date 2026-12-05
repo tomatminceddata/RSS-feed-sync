@@ -27575,7 +27575,37 @@
       "parser": "default",
       "discovered": "2026-12-05T16:08:56+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/05/best-apple-deals-of-the-week-12-5-26/",
+      "title": "Apple's (RED) AirPods Max 2 Drop $100 as MacBook and iPhone Black Friday Deals Stick Around",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-05T16:33:39+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-05T20:08:38+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/05/m6-macbook-pro-new-record-low/",
+      "title": "Amazon Just Beat Black Friday: M6 MacBook Pro Drops to New Record Low",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-05T16:23:23+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-05T20:08:38+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states/",
+      "title": "Apple Wallet Driver's Licenses Coming to These U.S. States",
+      "author": "Joe Rossignol",
+      "published": "2026-12-05T16:20:00+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-05T20:08:38+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-05T16:08:56+00:00"
+  "last_checked": "2026-12-05T20:08:38+00:00"
 }
