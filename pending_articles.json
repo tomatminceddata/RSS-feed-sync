@@ -27605,7 +27605,17 @@
       "parser": "default",
       "discovered": "2026-12-05T20:08:38+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/images-of-the-new-viltrox-af-40mm-f-1-2-pro-e-lens-coming-on-december-10/",
+      "title": "Images of the new Viltrox AF 40mm f/1.2 Pro E lens coming on December 10",
+      "author": "AndreaMobile",
+      "published": "2026-12-06T09:17:42+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-06T12:12:43+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-05T20:08:38+00:00"
+  "last_checked": "2026-12-06T12:12:43+00:00"
 }
