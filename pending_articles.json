@@ -27725,7 +27725,77 @@
       "parser": "default",
       "discovered": "2026-12-07T12:14:20+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/2026-dpreview-awards-sony-a7-v-wins-best-enthusiast-high-end-camera/",
+      "title": "2026 DPReview Awards: Sony a7 V wins Best Enthusiast / High-End Camera",
+      "author": "AndreaMobile",
+      "published": "2026-12-07T12:30:42+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T16:10:29+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/little-snitch-7-released-ai-assistant/",
+      "title": "Little Snitch 7 Brings Optional AI Assistant to Mac Firewall Utility",
+      "author": "Tim Hardwick",
+      "published": "2026-12-07T15:57:07+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T16:10:29+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/apple-home-collection-orders-expand/",
+      "title": "Apple Home Collection: Three More Accessories Now Available to Order",
+      "author": "Joe Rossignol",
+      "published": "2026-12-07T15:48:27+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T16:10:29+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/iphone-20-pro-durability-improvements/",
+      "title": "iPhone 20 Pro Rumored to Get Major Durability Improvements",
+      "author": "Hartley Charlton",
+      "published": "2026-12-07T15:43:01+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T16:10:29+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/sonos-black-friday-encore/",
+      "title": "Sonos Black Friday Encore Sale Takes Up to 25% Off Speakers, Soundbars, and More",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-07T15:27:59+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T16:10:29+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/apples-first-new-products-of-2027-rumored/",
+      "title": "Apple's First New Products of 2027 Rumored",
+      "author": "Joe Rossignol",
+      "published": "2026-12-07T15:18:32+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T16:10:29+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/sf-symbols-can-find-icons-from-sketches/",
+      "title": "Apple's SF Symbols App Can Find Icons From Your Sketches",
+      "author": "Hartley Charlton",
+      "published": "2026-12-07T14:21:12+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T16:10:29+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-07T12:14:20+00:00"
+  "last_checked": "2026-12-07T16:10:29+00:00"
 }
