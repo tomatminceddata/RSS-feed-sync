@@ -27795,7 +27795,87 @@
       "parser": "default",
       "discovered": "2026-12-07T16:10:29+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
+      "title": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
+      "author": "haileysteffens",
+      "published": "2026-12-07T17:00:00+00:00",
+      "feed": "PowerBIBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-07T20:08:53+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/homeview-ai-apps/",
+      "title": "ChatGPT, Claude, and Other AI Apps Coming to Apple HomeView",
+      "author": "Juli Clover",
+      "published": "2026-12-07T19:09:16+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T20:08:53+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/macos-golden-gate-27-3-rc/",
+      "title": "macOS Golden Gate 27.3 Release Candidate Now Available for Developers",
+      "author": "Juli Clover",
+      "published": "2026-12-07T18:25:22+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T20:08:53+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/apple-seeds-ios-27-3-rc/",
+      "title": "Apple Seeds iOS 27.3 and iPadOS 27.3 Release Candidates",
+      "author": "Juli Clover",
+      "published": "2026-12-07T18:21:04+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T20:08:53+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/apple-releases-watchos-27-3-rc/",
+      "title": "Apple Releases watchOS 27.3, tvOS 27.3 and visionOS 27.3 RCs",
+      "author": "Juli Clover",
+      "published": "2026-12-07T18:20:00+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T20:08:53+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/best-buy-holiday-sale-2/",
+      "title": "Best Buy Holiday Sale Introduces Big Savings on Apple Products, TVs, and More",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-07T16:29:13+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T20:08:53+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/apple-investigating-macbook-proled-pwm-sensitivity/",
+      "title": "Apple Investigating Display Flickering Sensitivity on New MacBook Pro",
+      "author": "Joe Rossignol",
+      "published": "2026-12-07T16:22:58+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T20:08:53+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/apple-welcomes-ruling-rejecting-demand/",
+      "title": "Apple Welcomes UK Ruling Rejecting $700 Million Demand",
+      "author": "Hartley Charlton",
+      "published": "2026-12-07T16:16:18+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T20:08:53+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-07T16:10:29+00:00"
+  "last_checked": "2026-12-07T20:08:53+00:00"
 }
