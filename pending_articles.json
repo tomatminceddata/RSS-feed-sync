@@ -27675,7 +27675,17 @@
       "parser": "default",
       "discovered": "2026-12-07T04:12:39+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/sony-tidbits-1930/",
+      "title": "Sony Tidbits…",
+      "author": "AndreaMobile",
+      "published": "2026-12-07T07:37:18+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T08:14:44+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-07T04:12:39+00:00"
+  "last_checked": "2026-12-07T08:14:44+00:00"
 }
