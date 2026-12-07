@@ -27685,7 +27685,47 @@
       "parser": "default",
       "discovered": "2026-12-07T08:14:44+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/sony-a7r-vi-tested-at-the-singapore-grand-prix/",
+      "title": "Sony A7R VI tested at the Singapore Grand Prix",
+      "author": "SonyAlpha Admin",
+      "published": "2026-12-07T10:08:04+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T12:14:20+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/amazon-deals-2026-12-07/",
+      "title": "Sony A7 IV for €1,999 and A1 for €5,099: today’s Sony deals on Amazon Europe, UK, Australia and partner shops",
+      "author": "AndreaMobile",
+      "published": "2026-12-07T08:38:13+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T12:14:20+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/apple-ai-agent-app-store-considered/",
+      "title": "Apple Weighs an App Store for AI Agents, But Is It Thinking Big Enough?",
+      "author": "Tim Hardwick",
+      "published": "2026-12-07T11:36:59+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T12:14:20+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/meta-muse-ai-agent-ios-app-eu/",
+      "title": "Meta's Muse AI Agent App Now Available in the EU",
+      "author": "Tim Hardwick",
+      "published": "2026-12-07T11:31:22+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T12:14:20+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-07T08:14:44+00:00"
+  "last_checked": "2026-12-07T12:14:20+00:00"
 }
