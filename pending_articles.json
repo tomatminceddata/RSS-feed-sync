@@ -27665,7 +27665,17 @@
       "parser": "default",
       "discovered": "2026-12-06T20:08:57+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/",
+      "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
+      "author": "Joe Rossignol",
+      "published": "2026-12-07T01:20:18+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-07T04:12:39+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-06T20:08:57+00:00"
+  "last_checked": "2026-12-07T04:12:39+00:00"
 }
