@@ -27875,7 +27875,67 @@
       "parser": "default",
       "discovered": "2026-12-07T20:08:53+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Understand-how-much-compute-your-SQL-pools-use-with-SQL-Pool/ba-p/5449414",
+      "title": "Understand how much compute your SQL pools use with SQL Pool Insights (Generally Available)",
+      "author": "Mariyaali",
+      "published": "2026-12-07T22:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-08T00:24:12+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/google-photos-2026-recap/",
+      "title": "Google Photos 2026 Recap Now Available With More Editing Options",
+      "author": "Juli Clover",
+      "published": "2026-12-07T23:35:33+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-08T00:24:12+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/ipados-27-3-visual-intelligence/",
+      "title": "iPadOS 27.3 Adds Apple Pencil Shortcut for Visual Intelligence",
+      "author": "Juli Clover",
+      "published": "2026-12-07T22:26:06+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-08T00:24:12+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/watchos-ipod-nano/",
+      "title": "watchOS Can Now Run on the iPod Nano",
+      "author": "Juli Clover",
+      "published": "2026-12-07T21:35:48+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-08T00:24:12+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/review/ugreen-magflow-chargers/",
+      "title": "Ugreen MagFlow Pro Review: A 25W Wireless Charger With Active Cooling",
+      "author": "Juli Clover",
+      "published": "2026-12-07T21:23:50+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-08T00:24:12+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/iphone-duo-six-weeks-later/",
+      "title": "iPhone Duo Six Weeks Later: Is It Worth $1,999?",
+      "author": "Juli Clover",
+      "published": "2026-12-07T20:18:27+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-08T00:24:12+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-07T20:08:53+00:00"
+  "last_checked": "2026-12-08T00:24:12+00:00"
 }
