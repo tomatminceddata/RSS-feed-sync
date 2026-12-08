@@ -28085,7 +28085,47 @@
       "parser": "default",
       "discovered": "2026-12-08T16:10:57+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Strengthening-security-in-Microsoft-Fabric-Outbound-Access/ba-p/5454801",
+      "title": "Strengthening security in Microsoft Fabric: Outbound Access Protection expands to more workloads",
+      "author": "bgautam",
+      "published": "2026-12-08T18:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-08T20:09:29+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Azure-Event-Hubs-shortcuts-to-Fabric-eventstreams-Preview/ba-p/5436803",
+      "title": "Azure Event Hubs shortcuts to Fabric eventstreams (Preview)",
+      "author": "ashishchhabria",
+      "published": "2026-12-08T17:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-08T20:09:29+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/how-to/whatsapp-schedule-message/",
+      "title": "How to Schedule a Message in WhatsApp",
+      "author": "Tim Hardwick",
+      "published": "2026-12-08T17:08:43+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-08T20:09:29+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/08/apple-repair-parts-for-macbook-proled-and-more/",
+      "title": "Apple Now Sells DIY Repair Parts for More Macs and Magic Accessories",
+      "author": "Joe Rossignol",
+      "published": "2026-12-08T16:50:12+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-08T20:09:29+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-08T16:10:57+00:00"
+  "last_checked": "2026-12-08T20:09:29+00:00"
 }
