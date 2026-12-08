@@ -27955,7 +27955,57 @@
       "parser": "default",
       "discovered": "2026-12-08T08:12:32+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/new-sony-fx5-reviews-3/",
+      "title": "New Sony FX5 reviews",
+      "author": "AndreaMobile",
+      "published": "2026-12-08T11:43:42+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-08T12:13:39+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/amazon-deals-2026-12-08/",
+      "title": "Sony A7 III drops to €1,192 (−48%), Alpha 1 at €5,099: Sony deals on Amazon Europe, UK and Australia",
+      "author": "AndreaMobile",
+      "published": "2026-12-08T03:16:01+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-08T12:13:39+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/08/apple-watch-siri-recap-live-rewind-privacy-review/",
+      "title": "Apple Watch Siri Recap and Live Rewind Face State Privacy Review",
+      "author": "Tim Hardwick",
+      "published": "2026-12-08T12:06:20+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-08T12:13:39+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/08/apple-developer-center-opens-europe/",
+      "title": "Apple's First European Developer Center Opens in Berlin",
+      "author": "Tim Hardwick",
+      "published": "2026-12-08T10:13:39+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-08T12:13:39+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/08/apple-announced-airpods-max-six-years-ago/",
+      "title": "Apple Announced AirPods Max Six Years Ago Today",
+      "author": "Hartley Charlton",
+      "published": "2026-12-08T09:00:12+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-08T12:13:39+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-08T08:12:32+00:00"
+  "last_checked": "2026-12-08T12:13:39+00:00"
 }
