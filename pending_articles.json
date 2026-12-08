@@ -27935,7 +27935,17 @@
       "parser": "default",
       "discovered": "2026-12-08T00:24:12+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/meta-muse-carplay/",
+      "title": "Meta Brings Muse AI Agent to CarPlay",
+      "author": "Juli Clover",
+      "published": "2026-12-08T00:45:10+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-08T04:10:48+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-08T00:24:12+00:00"
+  "last_checked": "2026-12-08T04:10:48+00:00"
 }
