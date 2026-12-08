@@ -27945,7 +27945,17 @@
       "parser": "default",
       "discovered": "2026-12-08T04:10:48+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/just-announced-new-ttartisan-full-frame-tilt-shift-24mm-f-5-6-fe-lens/",
+      "title": "Just announced: New TTartisan Full-Frame Tilt-Shift 24mm f/5.6 FE lens",
+      "author": "AndreaMobile",
+      "published": "2026-12-08T05:18:36+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-08T08:12:32+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-08T04:10:48+00:00"
+  "last_checked": "2026-12-08T08:12:32+00:00"
 }
