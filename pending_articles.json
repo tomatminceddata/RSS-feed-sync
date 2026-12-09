@@ -28215,7 +28215,47 @@
       "parser": "default",
       "discovered": "2026-12-09T12:16:37+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/here-are-the-hot-new-sony-sensors-coming-in-2027-33mp-fully-stacked-and-180mp-partially-stacked-sensors/",
+      "title": "Here are the hot new Sony sensors coming in 2027: 33MP fully stacked and 180MP partially stacked sensors",
+      "author": "AndreaMobile",
+      "published": "2026-12-09T13:06:49+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-09T16:12:44+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/09/last-chance-airpods-pro-3/",
+      "title": "This Might Be Your Last Chance to Get the AirPods Pro 3 at $149 With Christmas Delivery",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-09T15:18:52+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-09T16:12:44+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/09/apple-store-in-hyderabad-opens-tomorrow/",
+      "title": "Apple Store in Hyderabad Opens Tomorrow, Download Special Wallpaper",
+      "author": "Joe Rossignol",
+      "published": "2026-12-09T14:42:36+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-09T16:12:44+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/09/instagram-app-for-apple-tv-more-countries/",
+      "title": "Instagram App for Apple TV Expands to Seven More Countries",
+      "author": "Tim Hardwick",
+      "published": "2026-12-09T12:29:26+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-09T16:12:44+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-09T12:16:37+00:00"
+  "last_checked": "2026-12-09T16:12:44+00:00"
 }
