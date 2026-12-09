@@ -28195,7 +28195,27 @@
       "parser": "default",
       "discovered": "2026-12-09T08:15:21+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/09/apple-fights-eu-antitrust-fine-spotify/",
+      "title": "Apple Fights $2 Billion EU Antitrust Fine Over Spotify Complaint",
+      "author": "Tim Hardwick",
+      "published": "2026-12-09T12:01:35+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-09T12:16:37+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/09/apple-jony-ive-all-glass-iphone/",
+      "title": "Apple Is Still Protecting Jony Ive's All-Glass iPhone Vision",
+      "author": "Tim Hardwick",
+      "published": "2026-12-09T09:48:09+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-09T12:16:37+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-09T08:15:21+00:00"
+  "last_checked": "2026-12-09T12:16:37+00:00"
 }
