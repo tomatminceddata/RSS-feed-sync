@@ -28175,7 +28175,27 @@
       "parser": "default",
       "discovered": "2026-12-09T04:12:48+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/just-announced-new-meike-mix-35mm-f-1-2-aps-c-lens/",
+      "title": "Just announced: New Meike Mix 35mm f/1.2 APS-C Lens",
+      "author": "AndreaMobile",
+      "published": "2026-12-09T07:26:30+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-09T08:15:21+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/amazon-deals-2026-12-09/",
+      "title": "Today’s Sony deals in Europe, UK and Australia",
+      "author": "AndreaMobile",
+      "published": "2026-12-09T05:28:43+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-09T08:15:21+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-09T04:12:48+00:00"
+  "last_checked": "2026-12-09T08:15:21+00:00"
 }
