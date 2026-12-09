@@ -28125,7 +28125,47 @@
       "parser": "default",
       "discovered": "2026-12-08T20:09:29+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/mapcamera-november-bestsellers-sony-a7v-and-fx5-are-doing-great/",
+      "title": "Mapcamera November bestsellers: Sony A7V and FX5 are doing great",
+      "author": "AndreaMobile",
+      "published": "2026-12-08T22:09:49+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-09T00:24:33+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/",
+      "title": "ChatGPT Dots Can Now Have Their Own Email Addresses",
+      "author": "Juli Clover",
+      "published": "2026-12-08T23:36:30+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-09T00:24:33+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/08/mophie-juice-pack-extreme/",
+      "title": "Mophie Launches Juice Pack Extreme for iPhone 18 Pro",
+      "author": "Juli Clover",
+      "published": "2026-12-08T21:09:24+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-09T00:24:33+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/08/robot-homeview-2027-launch/",
+      "title": "Robotic HomeView With Movable Arm Could Launch in 2027",
+      "author": "Juli Clover",
+      "published": "2026-12-08T20:41:11+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-09T00:24:33+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-08T20:09:29+00:00"
+  "last_checked": "2026-12-09T00:24:33+00:00"
 }
