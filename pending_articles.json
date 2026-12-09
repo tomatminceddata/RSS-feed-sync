@@ -28165,7 +28165,17 @@
       "parser": "default",
       "discovered": "2026-12-09T00:24:33+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/08/firefox-iphone-vpn/",
+      "title": "Firefox's Free Built-In VPN Comes to iPhone",
+      "author": "Juli Clover",
+      "published": "2026-12-09T01:26:48+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-09T04:12:48+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-09T00:24:33+00:00"
+  "last_checked": "2026-12-09T04:12:48+00:00"
 }
