@@ -28255,7 +28255,27 @@
       "parser": "default",
       "discovered": "2026-12-09T16:12:44+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763",
+      "title": "Query templates in Fabric data agents: Faster, more consistent answers for SQL and semantic models (Preview)",
+      "author": "midesa",
+      "published": "2026-12-09T18:01:08+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-09T20:10:27+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/09/most-downloaded-iphone-apps-2026/",
+      "title": "The Most Downloaded iPhone Apps and Games of 2026",
+      "author": "Juli Clover",
+      "published": "2026-12-09T18:20:40+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-09T20:10:27+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-09T16:12:44+00:00"
+  "last_checked": "2026-12-09T20:10:27+00:00"
 }
