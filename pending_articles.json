@@ -28275,7 +28275,57 @@
       "parser": "default",
       "discovered": "2026-12-09T20:10:27+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/sony-steals-the-show-at-petapixels-2026-awards/",
+      "title": "Sony Steals the Show at PetaPixel’s 2026 Awards!",
+      "author": "AndreaMobile",
+      "published": "2026-12-09T22:39:40+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T00:27:32+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/",
+      "title": "iOS 27.3 Launches Next Week: Here's What's New",
+      "author": "Juli Clover",
+      "published": "2026-12-10T00:21:41+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T00:27:32+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/09/apple-camera-sensor-lab/",
+      "title": "Apple Gives Inside Look at French iPhone Camera Sensor Lab",
+      "author": "Juli Clover",
+      "published": "2026-12-10T00:08:19+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T00:27:32+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/09/apple-maps-look-around-uk/",
+      "title": "Apple Maps Look Around Now Available Across the UK",
+      "author": "Juli Clover",
+      "published": "2026-12-09T22:22:32+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T00:27:32+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/review/kiwibit-bird-feeder-2-pro/",
+      "title": "Kiwibit Bird Feeder 2 Pro Offers 4K Recording With Autofocus",
+      "author": "Juli Clover",
+      "published": "2026-12-09T22:16:48+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T00:27:32+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-09T20:10:27+00:00"
+  "last_checked": "2026-12-10T00:27:32+00:00"
 }
