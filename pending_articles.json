@@ -28435,7 +28435,67 @@
       "parser": "default",
       "discovered": "2026-12-10T16:11:00+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/new-heipi-hybrid-photo-video-tripod-head-surpasses-100k-on-kickstarter/",
+      "title": "• New Heipi Hybrid Photo/Video Tripod Head Surpasses $100K on Kickstarter",
+      "author": "AndreaMobile",
+      "published": "2026-12-10T19:13:20+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T20:09:55+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/",
+      "title": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix",
+      "author": "Juli Clover",
+      "published": "2026-12-10T18:54:41+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T20:09:55+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/10/iphone-managed-financing-restricted-mode/",
+      "title": "iPhone's New 'Restricted Mode' Can Block Apps If You Miss a Payment",
+      "author": "Joe Rossignol",
+      "published": "2026-12-10T18:43:02+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T20:09:55+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/10/apple-releases-27-3-homeview-software/",
+      "title": "Apple Releases 27.3 HomeView Software Update",
+      "author": "Juli Clover",
+      "published": "2026-12-10T18:18:30+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T20:09:55+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/10/chrome-gemini-improvements/",
+      "title": "Google Adds Chat-Based Skill Building to Gemini in Chrome",
+      "author": "Juli Clover",
+      "published": "2026-12-10T18:00:06+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T20:09:55+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/10/apple-iphone-duo-ad/",
+      "title": "New iPhone Duo Ad Arrives as Orders Ship Before Christmas",
+      "author": "Juli Clover",
+      "published": "2026-12-10T17:49:47+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T20:09:55+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-10T16:11:00+00:00"
+  "last_checked": "2026-12-10T20:09:55+00:00"
 }
