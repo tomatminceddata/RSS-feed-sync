@@ -28355,7 +28355,87 @@
       "parser": "default",
       "discovered": "2026-12-10T12:16:35+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/new-sony-pdt-fp1-successor-is-coming-soon/",
+      "title": "New Sony PDT-FP1 successor is coming soon?",
+      "author": "AndreaMobile",
+      "published": "2026-12-10T14:12:56+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T16:11:00+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/new-viltrox-40mm-f-1-2-aps-c-e-mount-lens-available-for-preorder/",
+      "title": "New Viltrox 40mm f/1.2 APS-C E-mount lens available for preorder",
+      "author": "AndreaMobile",
+      "published": "2026-12-10T13:38:57+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T16:11:00+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/10/philips-hue-cameras-doorbell-with-apple-home/",
+      "title": "Philips Hue Wired Cameras and Doorbell Now Work With Apple Home",
+      "author": "Tim Hardwick",
+      "published": "2026-12-10T15:41:55+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T16:11:00+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/10/get-850-off-macbook-pro/",
+      "title": "Get $850 Off M5 Max 16-Inch MacBook Pro With Rare All-Time Low Price",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-10T15:08:22+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T16:11:00+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/10/150-off-m4-ipad-air/",
+      "title": "Amazon Takes $150 Off M4 iPad Air With Return of Record Low Prices",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-10T14:39:18+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T16:11:00+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/10/sonos-adds-iphone-home-screen-widgets/",
+      "title": "Sonos Adds iPhone Home Screen Widgets for Music Playback",
+      "author": "Hartley Charlton",
+      "published": "2026-12-10T13:27:56+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T16:11:00+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/10/amazon-planning-devices-powered-by-alexa/",
+      "title": "Amazon Planning New Mobile Devices Powered by Alexa for 2027 and Beyond",
+      "author": "Hartley Charlton",
+      "published": "2026-12-10T13:13:46+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T16:11:00+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/10/ios-27-runs-on-android-open-source/",
+      "title": "iOS 27 Runs on Android Phones in New Open-Source Project",
+      "author": "Tim Hardwick",
+      "published": "2026-12-10T12:22:49+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-10T16:11:00+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-10T12:16:35+00:00"
+  "last_checked": "2026-12-10T16:11:00+00:00"
 }
