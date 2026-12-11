@@ -28575,7 +28575,27 @@
       "parser": "default",
       "discovered": "2026-12-11T08:14:30+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/11/four-iphones-20th-anniversary-pro-models/",
+      "title": "20th Anniversary iPhone Among Four 2027 Pro Models, Says Leaker",
+      "author": "Tim Hardwick",
+      "published": "2026-12-11T10:45:29+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-11T12:15:42+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/11/ai-assistant-instinct-expand-imessage-own-app/",
+      "title": "AI Assistant Instinct to Expand Beyond iMessage With Own App",
+      "author": "Tim Hardwick",
+      "published": "2026-12-11T10:18:05+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-11T12:15:42+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-11T08:14:30+00:00"
+  "last_checked": "2026-12-11T12:15:42+00:00"
 }
