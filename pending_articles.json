@@ -28595,7 +28595,77 @@
       "parser": "default",
       "discovered": "2026-12-11T12:15:42+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/this-is-genius-jeromy-created-a-pocketable-device-that-instantly-adds-open-gate-and-other-features-to-your-sony-camera/",
+      "title": "This is genius: Jeromy created a pocketable device that instantly adds open gate and other features to your Sony camera.",
+      "author": "AndreaMobile",
+      "published": "2026-12-11T12:59:48+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-11T16:12:24+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/11/will-apple-bring-back-airport-routers/",
+      "title": "AirPort Base Stations: Will Apple Ever Release Wi-Fi Routers Again?",
+      "author": "Joe Rossignol",
+      "published": "2026-12-11T15:32:28+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-11T16:12:24+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/11/apple-watch-series-12-99-off/",
+      "title": "Apple Watch Series 12 All-Time Low Prices Beginning to Slip, Get One at $99 Off for Christmas",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-11T14:57:22+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-11T16:12:24+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/11/iphone-air-3-missing-apple-roadmap/",
+      "title": "iPhone Air 3 Reportedly Missing From Apple's 2028 Roadmap",
+      "author": "Tim Hardwick",
+      "published": "2026-12-11T14:02:53+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-11T16:12:24+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/11/red-airpods-max-2-new-low-price/",
+      "title": "Apple's (RED) AirPods Max 2 Hits New Low Price of $429",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-11T13:49:14+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-11T16:12:24+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/11/iphone-21-could-feature-privacy-island/",
+      "title": "iPhone 21 Could Feature a 'Privacy Island' to Hide On-Screen Content",
+      "author": "Hartley Charlton",
+      "published": "2026-12-11T12:56:53+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-11T16:12:24+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/11/timberlake-documentary-streaming-apple-tv/",
+      "title": "'TIMBERLAKE' Four-Part Documentary Now Streaming on Apple TV",
+      "author": "Tim Hardwick",
+      "published": "2026-12-11T12:38:23+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-11T16:12:24+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-11T12:15:42+00:00"
+  "last_checked": "2026-12-11T16:12:24+00:00"
 }
