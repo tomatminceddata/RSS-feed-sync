@@ -28665,7 +28665,27 @@
       "parser": "default",
       "discovered": "2026-12-11T16:12:24+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/all-the-hot-sony-camera-and-lens-usa-deals-you-cannot-afford-to-miss/",
+      "title": "All the hot Sony camera and lens USA deals you cannot afford to miss",
+      "author": "AndreaMobile",
+      "published": "2026-12-11T19:44:34+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-11T20:10:29+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/11/the-macrumors-show-looking-back-on-5-years/",
+      "title": "The MacRumors Show: Looking Back on 5 Years of the Podcast",
+      "author": "Hartley Charlton",
+      "published": "2026-12-11T16:37:18+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-11T20:10:29+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-11T16:12:24+00:00"
+  "last_checked": "2026-12-11T20:10:29+00:00"
 }
