@@ -28555,7 +28555,27 @@
       "parser": "default",
       "discovered": "2026-12-11T00:29:05+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/hacked-sony-a7iii-video-performance-tested/",
+      "title": "Hacked Sony A7III video performance tested",
+      "author": "AndreaMobile",
+      "published": "2026-12-11T05:57:35+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-11T08:14:30+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/amazon-deals-2026-12-11/",
+      "title": "Today’s best Sony deals in Europe, UK and Australia: FX3 for £2,999, A1 for €5,099, A7R VI + 70-200mm GM II £1,000 off",
+      "author": "AndreaMobile",
+      "published": "2026-12-11T02:00:59+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-11T08:14:30+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-11T00:29:05+00:00"
+  "last_checked": "2026-12-11T08:14:30+00:00"
 }
