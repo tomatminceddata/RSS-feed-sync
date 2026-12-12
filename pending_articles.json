@@ -28685,7 +28685,37 @@
       "parser": "default",
       "discovered": "2026-12-11T20:10:29+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/11/ios-27-in-gta-vi/",
+      "title": "Modder Puts Working iOS 27 on GTA VI's In-Game Phone",
+      "author": "Juli Clover",
+      "published": "2026-12-12T00:17:58+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-12T00:28:24+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/11/apple-pay-promo-dominos/",
+      "title": "Apple Pay Users Can Get 35% Off Domino's This Weekend",
+      "author": "Juli Clover",
+      "published": "2026-12-11T22:14:29+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-12T00:28:24+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+      "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+      "author": "Juli Clover",
+      "published": "2026-12-11T20:57:16+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-12T00:28:24+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-11T20:10:29+00:00"
+  "last_checked": "2026-12-12T00:28:24+00:00"
 }
