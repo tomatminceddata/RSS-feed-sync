@@ -28745,7 +28745,27 @@
       "parser": "default",
       "discovered": "2026-12-12T16:10:31+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/10-off-storewide-at-brightin-star/",
+      "title": "10% OFF Storewide at Brightin Star!",
+      "author": "AndreaMobile",
+      "published": "2026-12-12T17:25:32+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-12T20:09:56+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/12/paypal-pay-later-via-apple-pay/",
+      "title": "Apple Pay Now Lets You 'Pay Later' With PayPal",
+      "author": "Joe Rossignol",
+      "published": "2026-12-12T16:55:53+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-12T20:09:56+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-12T16:10:31+00:00"
+  "last_checked": "2026-12-12T20:09:56+00:00"
 }
