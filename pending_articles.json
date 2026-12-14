@@ -28925,7 +28925,87 @@
       "parser": "default",
       "discovered": "2026-12-14T12:16:53+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/OneLake-and-the-Open-Lakehouse-Celebrating-progress-and-what-s/ba-p/5465560",
+      "title": "OneLake and the Open Lakehouse: Celebrating progress and what's next for Apache Iceberg, Polaris, and Ossie (Incubating)",
+      "author": "royon",
+      "published": "2026-12-14T15:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-14T16:12:20+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/sony-is-scheduled-to-present-a-new-stacking-sensor-on-december-16-triple-the-speed-of-the-sony-a1ii/",
+      "title": "Sony is scheduled to present a new stacking sensor on December 16: Triple the speed of the Sony A1II",
+      "author": "AndreaMobile",
+      "published": "2026-12-14T14:32:42+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T16:12:20+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-to-discontinue-mini-led-macbook-pro-in-2027/",
+      "title": "Apple Could Discontinue Mini-LED MacBook Pro Models in 2027",
+      "author": "Hartley Charlton",
+      "published": "2026-12-14T16:02:59+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T16:12:20+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/sony-holiday-sale/",
+      "title": "Sony Holiday Sale Takes Up to 50% Off Headphones, TVs, and More",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-14T15:32:35+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T16:12:20+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches/",
+      "title": "Apple Reportedly Plans Four AI Product Launches in Just a Few Months",
+      "author": "Hartley Charlton",
+      "published": "2026-12-14T14:04:45+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T16:12:20+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/airpods-5-on-sale-for-89/",
+      "title": "AirPods 5 on Sale for $89 All-Time Low Price at Amazon",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-14T13:57:50+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T16:12:20+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-battersea-projections-now-live-london/",
+      "title": "iPad-Drawn Christmas Baubles Light Up Battersea Power Station",
+      "author": "Tim Hardwick",
+      "published": "2026-12-14T12:49:15+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T16:12:20+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/",
+      "title": "Apple Reportedly Planning Major AI Server Upgrade in 2027",
+      "author": "Hartley Charlton",
+      "published": "2026-12-14T12:35:39+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T16:12:20+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-14T12:16:53+00:00"
+  "last_checked": "2026-12-14T16:12:20+00:00"
 }
