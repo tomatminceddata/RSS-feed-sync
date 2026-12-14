@@ -28895,7 +28895,37 @@
       "parser": "default",
       "discovered": "2026-12-14T08:16:14+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/chris-and-jordan-selected-the-best-and-worst-cameras-and-lenses-of-2026/",
+      "title": "Chris and Jordan selected the BEST and WORST Cameras and Lenses of 2026",
+      "author": "AndreaMobile",
+      "published": "2026-12-14T11:25:17+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T12:16:53+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/",
+      "title": "Apple CEO John Ternus Says He Uses Siri AI Many Times Daily, Rejects 'Passive' AI Label",
+      "author": "Tim Hardwick",
+      "published": "2026-12-14T12:15:05+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T12:16:53+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/arc-browser-mac-will-stop-working-december-22/",
+      "title": "Arc Browser for Mac Will Stop Working on December 22",
+      "author": "Tim Hardwick",
+      "published": "2026-12-14T11:32:33+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T12:16:53+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-14T08:16:14+00:00"
+  "last_checked": "2026-12-14T12:16:53+00:00"
 }
