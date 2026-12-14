@@ -28875,7 +28875,27 @@
       "parser": "default",
       "discovered": "2026-12-13T20:10:10+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/someone-got-doom-running-on-a-sony-%ce%b16500/",
+      "title": "Someone got Doom running on a Sony α6500",
+      "author": "AndreaMobile",
+      "published": "2026-12-14T06:15:35+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T08:16:14+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/amazon-deals-2026-12-14/",
+      "title": "Sony A7 III body for €999 at Fotokoch, FX3 £2,999 at Jessops: today’s Sony E-mount deals in Europe, UK and Australia",
+      "author": "AndreaMobile",
+      "published": "2026-12-14T04:57:43+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T08:16:14+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-13T20:10:10+00:00"
+  "last_checked": "2026-12-14T08:16:14+00:00"
 }
