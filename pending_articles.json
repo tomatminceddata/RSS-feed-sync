@@ -29005,7 +29005,157 @@
       "parser": "default",
       "discovered": "2026-12-14T16:12:20+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Iceberg-path-rewriting-for-OneLake-shortcuts-Generally-Available/ba-p/5464414",
+      "title": "Iceberg path rewriting for OneLake shortcuts (Generally Available)",
+      "author": "ramshukla",
+      "published": "2026-12-14T20:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "khoros",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Create-a-User-Data-Function-to-publish-Business-Events-from-Real/ba-p/5410769",
+      "title": "Create a User Data Function to publish Business Events from Real-Time hub (Generally Available)",
+      "author": "robece-msft",
+      "published": "2026-12-14T19:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "khoros",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/falcam-launches-the-treeroot-pro-taller-stiffer-and-built-for-heavy-telephoto-setups/",
+      "title": "Falcam Launches the TreeRoot Pro: Taller, Stiffer, and Built for Heavy Telephoto Setups",
+      "author": "AndreaMobile",
+      "published": "2026-12-14T20:03:03+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/mystery-teaser-a-chinese-brand-is-set-to-announce-a-significant-new-product-tomorrow/",
+      "title": "Mystery Teaser: A Chinese Brand Is Set to Announce a “Significant” New Product Tomorrow",
+      "author": "AndreaMobile",
+      "published": "2026-12-14T19:40:47+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions/",
+      "title": "Apple Shares 10 Things to Try With Siri AI in iOS 27.3",
+      "author": "Juli Clover",
+      "published": "2026-12-14T19:29:22+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/500k-apps-optimized-iphone-duo/",
+      "title": "Apple Says More Than 500,000 Apps Now Optimized for iPhone Duo",
+      "author": "Juli Clover",
+      "published": "2026-12-14T19:14:43+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/",
+      "title": "Apple Watch's Siri Recap and Live Rewind Delayed After Privacy Backlash",
+      "author": "Juli Clover",
+      "published": "2026-12-14T19:10:00+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
+      "title": "Apple Releases macOS Golden Gate 27.3 With Live Activities, Safari Vertical Tabs, AI Privacy Controls and More",
+      "author": "Juli Clover",
+      "published": "2026-12-14T18:20:46+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/",
+      "title": "iOS 27.3 is Out With a New Health App and Siri AI Usage Limits",
+      "author": "Juli Clover",
+      "published": "2026-12-14T18:13:29+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/homepod-27-3-software-siri-ai/",
+      "title": "Apple Releases HomePod Software 27.3 With Siri AI for HomePod Mini 2",
+      "author": "Juli Clover",
+      "published": "2026-12-14T18:12:00+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-releases-watchos-27-3/",
+      "title": "Apple Releases watchOS 27.3",
+      "author": "Juli Clover",
+      "published": "2026-12-14T18:11:00+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-releases-tvos-27-3/",
+      "title": "Apple Releases tvOS 27.3",
+      "author": "Juli Clover",
+      "published": "2026-12-14T18:07:00+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-releases-visionos-27-3/",
+      "title": "Apple Releases visionOS 27.3",
+      "author": "Juli Clover",
+      "published": "2026-12-14T18:06:00+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/verizon-iphone-handoff/",
+      "title": "Verizon Now Supports iPhone Handoff for $10 a Month",
+      "author": "Juli Clover",
+      "published": "2026-12-14T17:42:47+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/ios-27-4-siri-ai-expressive-voice-australian/",
+      "title": "iOS 27.4 Likely to Expand Siri AI's Expressive Voice to Australian English",
+      "author": "Joe Rossignol",
+      "published": "2026-12-14T16:39:59+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-14T20:10:46+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-14T16:12:20+00:00"
+  "last_checked": "2026-12-14T20:10:46+00:00"
 }
