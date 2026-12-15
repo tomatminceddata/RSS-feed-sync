@@ -29255,7 +29255,17 @@
       "parser": "default",
       "discovered": "2026-12-15T04:12:55+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/sony-e-mount-hackers-unlock-10-bit-4k-on-the-a7-iii-and-60p-open-gate-on-the-a7c-ii/",
+      "title": "Sony E-Mount Hackers Unlock 10-Bit 4K on the A7 III and 60p Open Gate on the A7C II",
+      "author": "AndreaMobile",
+      "published": "2026-12-15T06:41:13+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T08:14:43+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-15T04:12:55+00:00"
+  "last_checked": "2026-12-15T08:14:43+00:00"
 }
