@@ -29265,7 +29265,27 @@
       "parser": "default",
       "discovered": "2026-12-15T08:14:43+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/bhphoto-year-in-review-sonys-2026/",
+      "title": "BHphoto Year in Review: Sony’s 2026",
+      "author": "AndreaMobile",
+      "published": "2026-12-15T11:27:32+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T12:16:38+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/airpods-max-launched-six-years-ago/",
+      "title": "Six Years After Launch, AirPods Max Retain Their Original Design",
+      "author": "Hartley Charlton",
+      "published": "2026-12-15T09:00:10+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T12:16:38+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-15T08:14:43+00:00"
+  "last_checked": "2026-12-15T12:16:38+00:00"
 }
