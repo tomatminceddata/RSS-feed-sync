@@ -29285,7 +29285,87 @@
       "parser": "default",
       "discovered": "2026-12-15T12:16:38+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/poll-what-was-the-best-new-sony-camera-and-e-mount-lens-of-2026/",
+      "title": "POLL: What was the best new Sony camera and E-mount lens of 2026?",
+      "author": "AndreaMobile",
+      "published": "2026-12-15T14:18:10+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T16:12:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/iphone-20-rumored-to-feature-no-design-changes/",
+      "title": "iPhone 20 Rumored to Feature Virtually No Design Changes",
+      "author": "Hartley Charlton",
+      "published": "2026-12-15T15:33:52+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T16:12:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/macbook-neo-80-off/",
+      "title": "MacBook Neo Gets Up to $80 Off on Amazon With Christmas Delivery",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-15T14:52:37+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T16:12:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/apple-arcade-launches-in-hong-kong/",
+      "title": "Apple Arcade Launches in Hong Kong, But Only With iCloud+",
+      "author": "Hartley Charlton",
+      "published": "2026-12-15T13:25:17+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T16:12:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/hackintosh-returns/",
+      "title": "Hackintosh Returns? macOS 27 Can Seemingly Run on a Lenovo Laptop",
+      "author": "Hartley Charlton",
+      "published": "2026-12-15T13:22:38+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T16:12:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/apple-could-ditch-physical-sim-on-iphone-20-pro/",
+      "title": "Apple Could Ditch Physical SIM to Offer More iPhone 20 Pro Designs",
+      "author": "Hartley Charlton",
+      "published": "2026-12-15T13:11:00+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T16:12:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/apple-tv-arcade-bundled-with-icloud-more-countries/",
+      "title": "Apple TV and Apple Arcade Now Bundled With iCloud+ in More Countries",
+      "author": "Hartley Charlton",
+      "published": "2026-12-15T13:02:30+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T16:12:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/apple-begins-shipping-mac-minis-assembled-in-texas/",
+      "title": "Apple Begins Shipping Mac Minis Assembled in Texas",
+      "author": "Hartley Charlton",
+      "published": "2026-12-15T12:14:00+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T16:12:18+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-15T12:16:38+00:00"
+  "last_checked": "2026-12-15T16:12:18+00:00"
 }
