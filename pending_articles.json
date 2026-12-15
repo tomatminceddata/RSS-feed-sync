@@ -29155,7 +29155,77 @@
       "parser": "default",
       "discovered": "2026-12-14T20:10:46+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
+      "title": "Apple Intelligence Finally Launches in China With iOS 27.3",
+      "author": "Juli Clover",
+      "published": "2026-12-15T00:23:14+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T00:29:08+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-white-house-ballroom-donation-scrutiny/",
+      "title": "Apple Among Companies Questioned Over White House Ballroom Donations",
+      "author": "Juli Clover",
+      "published": "2026-12-15T00:05:29+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T00:29:08+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/apple-app-replacement-feature/",
+      "title": "Apple Adds App Replacement Option That Could Help EU Browser Makers",
+      "author": "Juli Clover",
+      "published": "2026-12-14T23:33:26+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T00:29:08+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/",
+      "title": "Claude Can Now Build Custom Home Screen Widgets for iPhone and iPad",
+      "author": "Juli Clover",
+      "published": "2026-12-14T23:17:49+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T00:29:08+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control/",
+      "title": "Safari in iOS 27.3 Can Tell Websites Not to Sell Your Data",
+      "author": "Juli Clover",
+      "published": "2026-12-14T22:50:55+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T00:29:08+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent/",
+      "title": "Gemini for iPhone Gets an Agent That Shops, Calls Businesses, and More",
+      "author": "Juli Clover",
+      "published": "2026-12-14T21:55:28+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T00:29:08+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/14/nintype-2-keyboard-app/",
+      "title": "Type Up to 200 Words Per Minute With the Nintype 2 Keyboard for iOS",
+      "author": "Juli Clover",
+      "published": "2026-12-14T20:20:42+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T00:29:08+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-14T20:10:46+00:00"
+  "last_checked": "2026-12-15T00:29:08+00:00"
 }
