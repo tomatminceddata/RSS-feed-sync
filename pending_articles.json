@@ -29365,7 +29365,177 @@
       "parser": "default",
       "discovered": "2026-12-15T16:12:18+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-catalog-not-your-data-How-we-designed-Catalog/ba-p/5464636",
+      "title": "Bring your catalog, not your data: How we designed Catalog Federation in Microsoft OneLake (Generally Available)",
+      "author": "ravra",
+      "published": "2026-12-15T20:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/2026-in-review-The-Microsoft-Fabric-and-Power-BI-stories-that/ba-p/5468308",
+      "title": "2026 in review: The Microsoft Fabric and Power BI stories that defined the year",
+      "author": "murray-kp",
+      "published": "2026-12-15T19:52:49+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-semantic-model-four-ways-to-ask-Bringing-governed-Power-BI/ba-p/5425752",
+      "title": "One semantic model, four ways to ask: Bringing governed Power BI data to AI",
+      "author": "farhansoomro",
+      "published": "2026-12-15T18:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-stream-to-many-tables-Simplifying-event-routing-with-Schema/ba-p/5466591",
+      "title": "One stream to many tables: Simplifying event routing with Schema-aware Eventstreams (Preview)",
+      "author": "arindamc",
+      "published": "2026-12-15T17:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
+      "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
+      "author": "elenadrakulms",
+      "published": "2026-12-15T18:00:00+00:00",
+      "feed": "PowerBIBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
+      "title": "Power BI December 2026 Feature Summary",
+      "author": "murray-kp",
+      "published": "2026-12-15T18:50:48+00:00",
+      "feed": "PowerBIBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/today-only-at-bhphoto-up-to-320-off-on-the-fast-prograde-type-a-cards-for-sony/",
+      "title": "Today only at BHphoto: Up to $320 off on the fast ProGrade Type A cards for Sony",
+      "author": "AndreaMobile",
+      "published": "2026-12-15T18:14:30+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/apple-watch-new-year-2027-challenge/",
+      "title": "Apple Watch 'Ring in the New Year' Challenge Starts January 1",
+      "author": "Juli Clover",
+      "published": "2026-12-15T19:54:34+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/apple-music-app-store-conversational-ai-search/",
+      "title": "Apple Music and App Store May Get Conversational AI Search",
+      "author": "Juli Clover",
+      "published": "2026-12-15T19:13:24+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/ios-27-4-safari-image-search/",
+      "title": "iOS 27.4 Beta Adds Image Search to Safari",
+      "author": "Juli Clover",
+      "published": "2026-12-15T18:50:32+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/apple-first-macos-golden-gate-27-4-beta/",
+      "title": "Apple Releases First macOS Golden Gate 27.4 Beta",
+      "author": "Juli Clover",
+      "published": "2026-12-15T18:07:52+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/first-ios-27-4-beta-now-available/",
+      "title": "First iOS 27.4 Beta Now Available",
+      "author": "Juli Clover",
+      "published": "2026-12-15T18:07:13+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/apple-seeds-watchos-27-4-beta-1/",
+      "title": "Apple Seeds First watchOS 27.4, tvOS 27.4 and visionOS 27.4 Betas",
+      "author": "Juli Clover",
+      "published": "2026-12-15T18:06:00+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/apple-testing-anniversary-iphone-with-ceramic/",
+      "title": "Apple Already Testing 20th-Anniversary iPhone With Ceramic Parts",
+      "author": "Hartley Charlton",
+      "published": "2026-12-15T17:05:23+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/apple-creator-studio-tutorial-videos/",
+      "title": "Apple Promotes Creator Studio With New Final Cut Pro and Logic Pro Tutorial Videos",
+      "author": "Joe Rossignol",
+      "published": "2026-12-15T16:57:31+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/apple-watch-ultra-3-549/",
+      "title": "Apple Watch Ultra 3 Drops to Record Low $549 at Best Buy",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-15T16:46:48+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/iphone-20-pro-titanium-camera-plateau/",
+      "title": "iPhone 20 Pro Could Feature Titanium Camera Plateau",
+      "author": "Hartley Charlton",
+      "published": "2026-12-15T16:26:33+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-15T20:10:17+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-15T16:12:18+00:00"
+  "last_checked": "2026-12-15T20:10:17+00:00"
 }
