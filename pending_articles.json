@@ -29645,7 +29645,67 @@
       "parser": "default",
       "discovered": "2026-12-16T12:12:05+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/sidney-diongzon-why-i-think-the-sony-a7s-iv-should-exist/",
+      "title": "Sidney Diongzon ” Why I think the Sony A7S IV should exist”",
+      "author": "AndreaMobile",
+      "published": "2026-12-16T14:44:36+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T16:08:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/16/best-apple-deals-for-christmas/",
+      "title": "All The Best Apple Deals You Can Still Get Delivered for Christmas",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-16T15:35:48+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T16:08:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/16/where-is-carplay-ultra/",
+      "title": "Where is CarPlay Ultra?",
+      "author": "Joe Rossignol",
+      "published": "2026-12-16T15:28:30+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T16:08:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/16/apple-home-collection-all-lg-products-available/",
+      "title": "Apple Home Collection: All LG Accessories Now Available",
+      "author": "Joe Rossignol",
+      "published": "2026-12-16T14:57:30+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T16:08:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/",
+      "title": "Apple Strikes $8.5 Billion US-Made Memory Deal for Future Modems",
+      "author": "Hartley Charlton",
+      "published": "2026-12-16T14:43:44+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T16:08:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/16/classic-youtube-app-icon-returns/",
+      "title": "YouTube Brings Back Classic iPhone App Icon After 14 Years",
+      "author": "Hartley Charlton",
+      "published": "2026-12-16T13:59:05+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T16:08:18+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-16T12:12:05+00:00"
+  "last_checked": "2026-12-16T16:08:18+00:00"
 }
