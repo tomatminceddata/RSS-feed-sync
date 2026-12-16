@@ -29585,7 +29585,17 @@
       "parser": "default",
       "discovered": "2026-12-16T00:25:12+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/apple-savings-interest-rate-3-75-apy/",
+      "title": "Apple Savings Account Interest Rate Increased to 3.75% APY",
+      "author": "Eric Slivka",
+      "published": "2026-12-16T03:00:46+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T04:09:51+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-16T00:25:12+00:00"
+  "last_checked": "2026-12-16T04:09:51+00:00"
 }
