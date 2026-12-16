@@ -29535,7 +29535,57 @@
       "parser": "default",
       "discovered": "2026-12-15T20:10:17+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/guide/ios-27-4-beta-features/",
+      "title": "Everything New in iOS 27.4 Beta 1",
+      "author": "Juli Clover",
+      "published": "2026-12-16T00:25:10+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T00:25:12+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/",
+      "title": "Gemini's Mac Computer Use Feature is Now Free",
+      "author": "Juli Clover",
+      "published": "2026-12-16T00:04:58+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T00:25:12+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/magic-accessories-new-firmware/",
+      "title": "New Firmware Available for Magic Keyboard, Mouse, and Trackpad",
+      "author": "Juli Clover",
+      "published": "2026-12-15T22:21:27+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T00:25:12+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/",
+      "title": "Frustrated Researcher Shares iOS Exploit Apple Hasn't Fixed",
+      "author": "Juli Clover",
+      "published": "2026-12-15T22:04:52+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T00:25:12+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/15/apple-shares-holiday-shipping-deadlines/",
+      "title": "Apple Shares Holiday Shipping Deadlines",
+      "author": "Juli Clover",
+      "published": "2026-12-15T20:44:01+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T00:25:12+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-15T20:10:17+00:00"
+  "last_checked": "2026-12-16T00:25:12+00:00"
 }
