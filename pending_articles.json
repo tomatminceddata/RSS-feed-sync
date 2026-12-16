@@ -29595,7 +29595,17 @@
       "parser": "default",
       "discovered": "2026-12-16T04:09:51+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/unofficial-sony-fx3-hack-claims-internal-4-2k-raw-persistent-open-gate-and-usb-c-ssd-recording/",
+      "title": "Unofficial Sony FX3 hack claims internal 4.2K RAW, persistent Open Gate and USB-C SSD recording",
+      "author": "AndreaMobile",
+      "published": "2026-12-16T07:10:04+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T08:13:42+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-16T04:09:51+00:00"
+  "last_checked": "2026-12-16T08:13:42+00:00"
 }
