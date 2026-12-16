@@ -29605,7 +29605,47 @@
       "parser": "default",
       "discovered": "2026-12-16T08:13:42+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/sg-image-teases-entirely-new-horizon-lens-series/",
+      "title": "SG-image teases entirely new Horizon lens series",
+      "author": "AndreaMobile",
+      "published": "2026-12-16T10:13:15+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T12:12:05+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/cined-picks-the-sony-fx5-over-the-panasonic-shx1-with-nearly-twice-the-sensor-readout-speed/",
+      "title": "CineD picks the Sony FX5 over the Panasonic SHX1, with nearly twice the sensor readout speed",
+      "author": "AndreaMobile",
+      "published": "2026-12-16T09:20:50+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T12:12:05+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs/",
+      "title": "Apple Fixes Over 200 Security Vulnerabilities on Older Macs",
+      "author": "Hartley Charlton",
+      "published": "2026-12-16T12:08:35+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T12:12:05+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/16/airpods-max-3-everything-to-expect/",
+      "title": "AirPods Max 3: Everything to Expect",
+      "author": "Hartley Charlton",
+      "published": "2026-12-16T09:00:10+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T12:12:05+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-16T08:13:42+00:00"
+  "last_checked": "2026-12-16T12:12:05+00:00"
 }
