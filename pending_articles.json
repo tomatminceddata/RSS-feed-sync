@@ -29705,7 +29705,67 @@
       "parser": "default",
       "discovered": "2026-12-16T16:08:18+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Use-Google-BigQuery-data-with-Power-BI-through-Microsoft-Fabric/ba-p/5449302",
+      "title": "Use Google BigQuery data with Power BI through Microsoft Fabric Mirroring",
+      "author": "MichaelaIsaacs",
+      "published": "2026-12-16T18:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-16T20:09:00+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Define-the-outcome-boundaries-and-validation-for-Project-Osmos/ba-p/5462259",
+      "title": "Define the outcome, boundaries, and validation for Project Osmos tasks (Preview)",
+      "author": "achrafc_msft",
+      "published": "2026-12-16T17:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-16T20:09:00+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Understand-how-your-Power-Query-query-runs/ba-p/5446785",
+      "title": "Power Query Corner: Understand how your Power Query query runs",
+      "author": "miguel",
+      "published": "2026-12-16T19:00:00+00:00",
+      "feed": "PowerBIBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-16T20:09:00+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/16/iphone-duo-vs-iphone-18-pro-ipad-mini/",
+      "title": "iPhone Duo vs. iPhone 18 Pro and iPad mini: Which Setup Wins?",
+      "author": "Juli Clover",
+      "published": "2026-12-16T19:29:32+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T20:09:00+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/",
+      "title": "Apple Store Employees Say Vision Pro 'Feels Like a Dead Product'",
+      "author": "Juli Clover",
+      "published": "2026-12-16T18:50:07+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T20:09:00+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/16/final-apple-support-community-shutdowns/",
+      "title": "Apple Shutting Down Its Last Remaining Customer Support Forums",
+      "author": "Joe Rossignol",
+      "published": "2026-12-16T16:33:49+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-16T20:09:00+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-16T16:08:18+00:00"
+  "last_checked": "2026-12-16T20:09:00+00:00"
 }
