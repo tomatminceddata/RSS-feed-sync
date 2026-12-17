@@ -29765,7 +29765,57 @@
       "parser": "default",
       "discovered": "2026-12-16T20:09:00+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Why-semantic-model-AI-readiness-comes-first-in-conversational/ba-p/5462340",
+      "title": "Why semantic model AI readiness comes first in conversational analytics",
+      "author": "farhansoomro",
+      "published": "2026-12-16T22:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-17T00:21:10+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/save-up-to-40-on-bhphoto-used-pro-gear/",
+      "title": "Save Up to 40% on BHphoto used PRO gear",
+      "author": "AndreaMobile",
+      "published": "2026-12-16T20:51:04+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T00:21:10+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
+      "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
+      "author": "Juli Clover",
+      "published": "2026-12-16T23:24:17+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T00:21:10+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/",
+      "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
+      "author": "Juli Clover",
+      "published": "2026-12-16T22:01:38+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T00:21:10+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326/",
+      "title": "Apple Releases New Firmware for Beats Solo Buds",
+      "author": "Juli Clover",
+      "published": "2026-12-16T20:36:09+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T00:21:10+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-16T20:09:00+00:00"
+  "last_checked": "2026-12-17T00:21:10+00:00"
 }
