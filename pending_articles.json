@@ -29845,7 +29845,77 @@
       "parser": "default",
       "discovered": "2026-12-17T08:12:01+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/confirmed-new-sony-entry-level-cameras-coming-and-uses-older-sony-battery/",
+      "title": "Confirmed: New Sony entry level cameras coming and uses “older” Sony battery",
+      "author": "AndreaMobile",
+      "published": "2026-12-17T13:25:39+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T16:08:43+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/sony-a7-iii-hack-now-claims-internal-10-bit-422-at-4k30p-and-1080p120-with-permanent-installation/",
+      "title": "Sony A7 III hack now claims internal 10-bit 4:2:2 at 4K30p and 1080p120, with permanent installation",
+      "author": "AndreaMobile",
+      "published": "2026-12-17T12:23:25+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T16:08:43+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/17/apple-sports-app-updated-with-these-new-features/",
+      "title": "Apple Sports App Updated With These New Features",
+      "author": "Joe Rossignol",
+      "published": "2026-12-17T16:01:04+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T16:08:43+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/17/six-apple-products-discontinued-this-year/",
+      "title": "The Six Most Notable Apple Products Discontinued in 2026",
+      "author": "Joe Rossignol",
+      "published": "2026-12-17T15:37:07+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T16:08:43+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/17/apple-watch-series-12-ceramic-titanium/",
+      "title": "Apple Watch Series 12 Ceramic and Titanium Models Get Big Discounts Ahead of Christmas",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-17T14:58:34+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T16:08:43+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/17/epic-says-apple-withheld-documents/",
+      "title": "Epic Games Claims Apple Withheld Hundreds of App Store Documents",
+      "author": "Hartley Charlton",
+      "published": "2026-12-17T13:24:12+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T16:08:43+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/17/apple-expands-self-service-repair-to-india/",
+      "title": "Apple Expands Self Service Repair Program to India",
+      "author": "Hartley Charlton",
+      "published": "2026-12-17T12:30:05+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T16:08:43+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-17T08:12:01+00:00"
+  "last_checked": "2026-12-17T16:08:43+00:00"
 }
