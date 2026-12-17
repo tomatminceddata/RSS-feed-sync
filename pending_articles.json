@@ -29815,7 +29815,37 @@
       "parser": "default",
       "discovered": "2026-12-17T00:21:10+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/full-specs-of-the-samyang-af-28-135mm-f2-8-vcm-fe-listed-weighs-858g-and-is-coming-in-february-2027/",
+      "title": "Full specs of the Samyang AF 28-135mm F2.8 VCM FE listed: weighs 858g and is coming in February 2027",
+      "author": "AndreaMobile",
+      "published": "2026-12-17T05:56:37+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T08:12:01+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/amazon-deals-2026-12-17/",
+      "title": "Sony deals in Europe: A7 III body £930 (−38%), A1 €4,844 (−25%) and FE 200-600mm €1,399",
+      "author": "AndreaMobile",
+      "published": "2026-12-17T05:15:52+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T08:12:01+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/cleaner-low-light-footage-and-4k-upscaling-for-the-holidays-offline-no-subscription-required/",
+      "title": "Cleaner Low-Light Footage and 4K Upscaling for the Holidays – Offline & No Subscription Required",
+      "author": "AndreaMobile",
+      "published": "2026-12-17T05:10:54+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T08:12:01+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-17T00:21:10+00:00"
+  "last_checked": "2026-12-17T08:12:01+00:00"
 }
