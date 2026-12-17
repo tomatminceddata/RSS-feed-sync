@@ -29915,7 +29915,77 @@
       "parser": "default",
       "discovered": "2026-12-17T16:08:43+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-data-silos-to-OneLake-Wallenius-Wilhelmsen-s-journey-from/ba-p/5468365",
+      "title": "From data silos to OneLake: Wallenius Wilhelmsen's journey from Databricks and Synapse to Microsoft Fabric",
+      "author": "anuyogam",
+      "published": "2026-12-17T19:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-17T20:08:22+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Beyond-row-counts-Benchmarking-Project-Osmos-Preview/ba-p/5465905",
+      "title": "Beyond row counts: Benchmarking Project Osmos (Preview)",
+      "author": "achrafc_msft",
+      "published": "2026-12-17T18:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-17T20:08:22+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
+      "title": "Plan your Fabric governance architecture with policies (Preview)",
+      "author": "t-dmarcovich1",
+      "published": "2026-12-17T17:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-17T20:08:22+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/the-very-popular-kodak-slidetag-is-now-in-stock/",
+      "title": "The very popular Kodak SlideTag is now in Stock",
+      "author": "AndreaMobile",
+      "published": "2026-12-17T19:09:06+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T20:08:22+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/",
+      "title": "iPhone 6s Plus and iPhone XS Max Now Obsolete",
+      "author": "Juli Clover",
+      "published": "2026-12-17T19:06:04+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T20:08:22+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/17/apple-seeds-first-ios-27-4-public-beta/",
+      "title": "First iOS 27.4 and macOS Golden Gate 27.4 Public Betas Now Available",
+      "author": "Juli Clover",
+      "published": "2026-12-17T18:38:04+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T20:08:22+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/17/apple-testing-ios-27-3-1/",
+      "title": "Apple Begins Testing iOS 27.3.1 Update for iPhones",
+      "author": "Joe Rossignol",
+      "published": "2026-12-17T16:56:06+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-17T20:08:22+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-17T16:08:43+00:00"
+  "last_checked": "2026-12-17T20:08:22+00:00"
 }
