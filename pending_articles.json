@@ -29985,7 +29985,37 @@
       "parser": "default",
       "discovered": "2026-12-17T20:08:22+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/",
+      "title": "Alleged iPhone 18 Dummy Ditches the Camera Bump",
+      "author": "Juli Clover",
+      "published": "2026-12-18T00:09:50+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-18T00:22:05+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259/",
+      "title": "Apple Releases Safari Technology Preview 259 With Bug Fixes and Performance Improvements",
+      "author": "Juli Clover",
+      "published": "2026-12-17T22:44:08+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-18T00:22:05+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/17/airpods-pro-hearing-health-mexico/",
+      "title": "AirPods Pro Hearing Aid Feature Launches in Mexico",
+      "author": "Juli Clover",
+      "published": "2026-12-17T22:35:28+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-18T00:22:05+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-17T20:08:22+00:00"
+  "last_checked": "2026-12-18T00:22:05+00:00"
 }
