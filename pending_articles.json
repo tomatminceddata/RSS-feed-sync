@@ -30055,7 +30055,17 @@
       "parser": "default",
       "discovered": "2026-12-18T08:10:45+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/its-happening-major-sony-rumors-coming-today/",
+      "title": "It’s happening…MAJOR Sony rumors coming today!!!!",
+      "author": "AndreaMobile",
+      "published": "2026-12-18T12:05:04+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-18T12:12:28+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-18T08:10:45+00:00"
+  "last_checked": "2026-12-18T12:12:28+00:00"
 }
