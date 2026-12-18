@@ -30065,7 +30065,67 @@
       "parser": "default",
       "discovered": "2026-12-18T12:12:28+00:00",
       "status": "pending"
+    },
+    {
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-December-2026-release/ba-p/5468677",
+      "title": "On-premises data gateway December 2026 release",
+      "author": "goupadhy",
+      "published": "2026-12-18T15:00:00+00:00",
+      "feed": "MicrosoftFabricBlog",
+      "parser": "wordpress",
+      "discovered": "2026-12-18T16:09:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/confirmed-sony-a7s-iv-with-16-8mp-sensor-coming-soon/",
+      "title": "Confirmed: Sony A7s IV with 16.8MP sensor coming soon!",
+      "author": "AndreaMobile",
+      "published": "2026-12-18T14:39:51+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-18T16:09:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.sonyalpharumors.com/security-report-sony-a7-iv-image-signing-keys-could-be-at-risk/",
+      "title": "Security report: Sony A7 IV image-signing keys could be at risk",
+      "author": "AndreaMobile",
+      "published": "2026-12-18T07:43:33+00:00",
+      "feed": "SonyAlphaRumors",
+      "parser": "default",
+      "discovered": "2026-12-18T16:09:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/18/best-apple-deals-of-the-week-12-18-26/",
+      "title": "Unwrap Apple's Best Holiday Deals: AirPods, iPad Air, and More Hit Record Lows",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-18T15:58:00+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-18T16:09:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/",
+      "title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
+      "author": "Joe Rossignol",
+      "published": "2026-12-18T15:47:10+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-18T16:09:18+00:00",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/18/airpods-max-2-holiday-deal-returns/",
+      "title": "AirPods Max 2 Hits Black Friday Low: $399 Holiday Deal Returns",
+      "author": "Mitchel Broussard",
+      "published": "2026-12-18T14:22:03+00:00",
+      "feed": "MacRumors",
+      "parser": "default",
+      "discovered": "2026-12-18T16:09:18+00:00",
+      "status": "pending"
     }
   ],
-  "last_checked": "2026-12-18T12:12:28+00:00"
+  "last_checked": "2026-12-18T16:09:18+00:00"
 }
